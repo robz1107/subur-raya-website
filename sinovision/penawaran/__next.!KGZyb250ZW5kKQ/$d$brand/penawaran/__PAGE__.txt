@@ -1,0 +1,30 @@
+4:"$Sreact.fragment"
+5:"/subur-raya-website/_next/static/chunks/2_fxnk36s8uq_.js"
+6:I[39756,["$5"],"default"]
+7:I[37457,["$5"],"default"]
+c:"/subur-raya-website/_next/static/chunks/29393ef7n05e9.js"
+d:"/subur-raya-website/_next/static/chunks/3p5bprpmln6w0.js"
+e:I[72594,["$c","$d"],"default"]
+f:I[47637,["$c","$d"],"QuoteList"]
+10:I[97367,["$5"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$5"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$5"],"$16"]
+9:X
+9:C
+a:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$4","c",{"children":[["$","div",null,{"className":"wrap","children":[["$","nav",null,{"className":"crumbs","aria-label":"Breadcrumb","children":[[["$","span","0",{"style":{"display":"contents"},"children":[false,["$","$Le",null,{"href":"/","children":"Beranda"}]]}],["$","span","1",{"style":{"display":"contents"},"children":[["$","span",null,{"className":"sep","children":"/"}],["$","span",null,{"children":"Daftar Penawaran"}]]}]],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Beranda\",\"item\":\"https://robz1107.github.io/subur-raya-website/sinovision/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Daftar Penawaran\"}]}"}}]]}],["$","h1",null,{"className":"page-title","children":"Daftar Penawaran"}],["$","p",null,{"className":"lead","style":{"marginTop":-8,"marginBottom":22},"children":"Kumpulkan produk untuk proyek Anda, lalu kirim ke tim sales untuk mendapatkan harga proyek."}],["$","$Lf",null,{"brandName":"Sinovision","color":"#d42027","waNumber":"6281200000000","email":"sales@suburraya.co.id"}]]}],[["$","script","script-0",{"src":"/subur-raya-website/_next/static/chunks/3p5bprpmln6w0.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$a"}}]]
+3:[["children",{"s":"penawaran","h":64,"d":{"r":["$","$4","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+2:[["children",{"s":{"n":"brand","t":"d","k":"sinovision","s":[]},"h":32,"c":"$Q3"}]]
+1:[["children",{"s":"(frontend)","h":112,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Daftar Penawaran | Sinovision"}],["$","meta","1",{"name":"description","content":"Kumpulkan produk Sinovision untuk proyek Anda, lalu kirim ke tim sales untuk mendapatkan harga proyek."}],["$","meta","2",{"name":"application-name","content":"Sinovision"}],["$","meta","3",{"name":"robots","content":"noindex, follow"}],["$","link","4",{"rel":"canonical","href":"https://robz1107.github.io/subur-raya-website/sinovision/penawaran/"}],["$","meta","5",{"property":"og:title","content":"Daftar Penawaran | Sinovision"}],["$","meta","6",{"property":"og:description","content":"Kumpulkan produk Sinovision untuk proyek Anda, lalu kirim ke tim sales untuk mendapatkan harga proyek."}],["$","meta","7",{"property":"og:site_name","content":"Sinovision"}],["$","meta","8",{"property":"og:locale","content":"id_ID"}],["$","meta","9",{"property":"og:image","content":"https://robz1107.github.io/subur-raya-website/api/media/file/sinovision.png"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Daftar Penawaran | Sinovision"}],["$","meta","13",{"name":"twitter:description","content":"Kumpulkan produk Sinovision untuk proyek Anda, lalu kirim ke tim sales untuk mendapatkan harga proyek."}],["$","meta","14",{"name":"twitter:image","content":"https://robz1107.github.io/subur-raya-website/api/media/file/sinovision.png"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$a"}},"a":"$@19","u":"$@1a","b":"TfUcQOam0Ea_kB7KUj1l1"}
+12:null
+1a:true
+a:300
+a:C
+19:0
+8:"$undefined"
+18:"$undefined"
+13:"$undefined"

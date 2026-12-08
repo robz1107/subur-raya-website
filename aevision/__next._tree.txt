@@ -1,0 +1,7 @@
+:HL["/subur-raya-website/_next/static/chunks/0jp42x7bbmr35.css","style"]
+:HL["/subur-raya-website/_next/static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/subur-raya-website/api/media/file/aevision.png","image"]
+3:[["children",{"s":"__PAGE__","h":128}]]
+2:[["children",{"s":{"n":"brand","t":"d","k":"aevision","s":[]},"h":32,"c":"$Q3"}]]
+1:[["children",{"s":"(frontend)","h":112,"c":"$Q2"}]]
+0:{"b":"TfUcQOam0Ea_kB7KUj1l1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

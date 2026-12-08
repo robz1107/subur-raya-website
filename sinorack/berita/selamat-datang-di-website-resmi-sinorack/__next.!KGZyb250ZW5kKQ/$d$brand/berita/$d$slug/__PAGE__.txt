@@ -1,0 +1,31 @@
+4:"$Sreact.fragment"
+5:"/subur-raya-website/_next/static/chunks/2_fxnk36s8uq_.js"
+6:I[39756,["$5"],"default"]
+7:I[37457,["$5"],"default"]
+e:"/subur-raya-website/_next/static/chunks/29393ef7n05e9.js"
+f:"/subur-raya-website/_next/static/chunks/3bfh9i0oiawi5.js"
+10:I[72594,["$e","$f"],"default"]
+11:I[97367,["$5"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$5"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$5"],"$17"]
+9:X
+9:C
+a:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$4","c",{"children":[["$","div",null,{"className":"wrap","children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"NewsArticle\",\"headline\":\"Selamat datang di website resmi Sinorack\",\"datePublished\":\"2026-12-05T13:47:53.736Z\",\"dateModified\":\"2026-12-05T13:47:53.737Z\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"Sinorack\"},\"mainEntityOfPage\":\"https://robz1107.github.io/subur-raya-website/sinorack/berita/selamat-datang-di-website-resmi-sinorack\"}"}}],["$","nav",null,{"className":"crumbs","aria-label":"Breadcrumb","children":[[["$","span","0",{"style":{"display":"contents"},"children":[false,["$","$L10",null,{"href":"/","children":"Beranda"}]]}],["$","span","1",{"style":{"display":"contents"},"children":[["$","span",null,{"className":"sep","children":"/"}],["$","$L10",null,{"href":"/berita","children":"Berita"}]]}],["$","span","2",{"style":{"display":"contents"},"children":[["$","span",null,{"className":"sep","children":"/"}],["$","span",null,{"children":"Selamat datang di website resmi Sinorack"}]]}]],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Beranda\",\"item\":\"https://robz1107.github.io/subur-raya-website/sinorack/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Berita\",\"item\":\"https://robz1107.github.io/subur-raya-website/sinorack/berita\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Selamat datang di website resmi Sinorack\"}]}"}}]]}],["$","article",null,{"className":"article","children":[["$","h1",null,{"className":"page-title","style":{"marginBottom":6},"children":"Selamat datang di website resmi Sinorack"}],["$","span",null,{"className":"note","children":"5 Desember 2026"}],null,["$","div",null,{"className":"body","children":["$","div",null,{"className":"payload-richtext","children":[["$","p","0",{"children":["Website resmi Sinorack kini hadir untuk memudahkan Anda menemukan produk yang tepat."]}],["$","p","1",{"children":["Di sini Anda dapat melihat katalog produk per kategori, membaca spesifikasi, mengunduh datasheet, dan menghubungi tim sales kami langsung lewat WhatsApp."]}],["$","p","2",{"children":["Sinorack didistribusikan resmi di Indonesia oleh PT Subur Raya Computindo."]}]]}]}],["$","p",null,{"style":{"marginTop":32},"children":["$","$L10",null,{"href":"/berita","children":"← Semua berita"}]}]]}]]}],[["$","script","script-0",{"src":"/subur-raya-website/_next/static/chunks/3bfh9i0oiawi5.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$a"}}]]
+b:[["children",{"s":{"n":"slug","t":"d","k":"selamat-datang-di-website-resmi-sinorack","s":[]},"h":96,"d":{"r":["$","$4","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$9","s":"$a"},"c":"$Qd"}]]
+3:[["children",{"s":"berita","h":64,"d":{"r":["$","$4","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+2:[["children",{"s":{"n":"brand","t":"d","k":"sinorack","s":[]},"h":32,"c":"$Q3"}]]
+1:[["children",{"s":"(frontend)","h":112,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$4","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Selamat datang di website resmi Sinorack | Sinorack"}],["$","meta","1",{"name":"description","content":"Temukan katalog produk Sinorack, spesifikasi lengkap dan kontak sales resmi di website ini."}],["$","meta","2",{"name":"application-name","content":"Sinorack"}],["$","meta","3",{"name":"robots","content":"noindex, nofollow"}],["$","link","4",{"rel":"canonical","href":"https://robz1107.github.io/subur-raya-website/sinorack/berita/selamat-datang-di-website-resmi-sinorack/"}],["$","meta","5",{"property":"og:title","content":"Selamat datang di website resmi Sinorack"}],["$","meta","6",{"property":"og:description","content":"Temukan katalog produk Sinorack, spesifikasi lengkap dan kontak sales resmi di website ini."}],["$","meta","7",{"property":"og:type","content":"article"}],["$","meta","8",{"property":"article:published_time","content":"2026-12-05T13:47:53.736Z"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Selamat datang di website resmi Sinorack"}],["$","meta","11",{"name":"twitter:description","content":"Temukan katalog produk Sinorack, spesifikasi lengkap dan kontak sales resmi di website ini."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$a"}},"a":"$@1a","u":"$@1b","b":"TfUcQOam0Ea_kB7KUj1l1"}
+13:null
+1b:true
+a:300
+a:C
+1a:0
+c:"$undefined"
+8:"$undefined"
+19:"$undefined"
+14:"$undefined"

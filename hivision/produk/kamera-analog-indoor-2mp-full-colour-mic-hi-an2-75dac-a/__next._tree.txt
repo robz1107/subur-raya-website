@@ -1,0 +1,9 @@
+:HL["/subur-raya-website/_next/static/chunks/0jp42x7bbmr35.css","style"]
+:HL["/subur-raya-website/_next/static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/subur-raya-website/api/media/file/hivision.png","image"]
+5:[["children",{"s":"__PAGE__","h":160}]]
+4:[["children",{"s":{"n":"slug","t":"d","k":"kamera-analog-indoor-2mp-full-colour-mic-hi-an2-75dac-a","s":["kategori"]},"h":96,"c":"$Q5"}]]
+3:[["children",{"s":"produk","h":64,"c":"$Q4"}]]
+2:[["children",{"s":{"n":"brand","t":"d","k":"hivision","s":[]},"h":32,"c":"$Q3"}]]
+1:[["children",{"s":"(frontend)","h":112,"c":"$Q2"}]]
+0:{"b":"TfUcQOam0Ea_kB7KUj1l1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
